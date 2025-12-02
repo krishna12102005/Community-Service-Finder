@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🏘️ Community Service Finder (CSF)
 
-First, run the development server:
+Empowering communities by connecting people who need help with those willing to offer it.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+![License](https://img.shields.io/badge/License-MIT-blue)
+![Contributions](https://img.shields.io/badge/Contributions-Welcome-green)
+![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
+![Tech](https://img.shields.io/badge/Stack-Java%20%7C%20SpringBoot%20%7C%20MySQL%20%7C%20TailwindCSS-orange)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+</div>
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📌 Overview
 
-To learn more about Next.js, take a look at the following resources:
+**Community Service Finder (CSF)** is a platform that bridges the gap between individuals who need help and volunteers willing to support them. Users can either:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- 🆘 Request help (food, tutoring, medical, assistance, cleaning)
+- 🤝 Offer help (volunteering, donations, skills, time)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The platform ensures **location-based matching**, a **built-in chat system**, and an **admin-controlled moderation pipeline** for safety and trust.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🧭 Core Objectives
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Strengthen local community connection
+- Provide accessible support to vulnerable users
+- Create a verified environment for trusted help exchange
+- Encourage volunteering and civic responsibility
+
+---
+
+## ✨ Features
+
+### 👥 Role-Based System
+- **Seeker**
+- **Helper**
+- **Admin**
+
+### 📍 Location-Aware Matching
+- Personalized feed based on proximity
+- Category-based filtering
+
+### 💬 Built-in Messaging
+- One-to-one secure chat
+- Seen & timestamp indicators
+
+### 🗂 Moderator Tools (Admin)
+- Approve / Reject posts
+- User monitoring and analytics
+- Report handling and flags
+
+### 🎨 UI/UX Design Philosophy
+- Minimal
+- Accessible
+- Mobile-responsive
+- Neutral soft color palette (light theme)
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Technologies |
+|-------|-------------|
+| Frontend | HTML, CSS, JavaScript, Tailwind CSS (React optional future stage) |
+| Backend | Java, Spring Boot |
+| Database | MySQL |
+| Authentication | JWT + Spring Security |
+| DevOps | Git, GitHub, CI/CD (planned) |
+| Deployment Targets | AWS / Vercel / Render / Firebase (TBD implementation stage) |
+
+---
+
+## 🧱 System Architecture
+
+```mermaid
+graph TD;
+
+User -->|HTTP| Frontend;
+Frontend -->|REST API| Backend;
+Backend --> Database[(MySQL)];
+Admin -->|Secure Access| Backend;
+Backend --> MessagingService((Chat System));
